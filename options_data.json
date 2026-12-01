@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T12:15:24.763527",
+  "last_updated": "2026-12-01T12:20:18.943873",
   "symbols": {
     "GLD": {
       "current_price": 332.1499938964844,
@@ -9,7 +9,7 @@
           "calls": [
             {
               "strike": 275.0,
-              "openInterest": 0,
+              "openInterest": 1,
               "impliedVolatility": 1.0000000000000003e-05
             },
             {
@@ -239,12 +239,12 @@
             },
             {
               "strike": 360.0,
-              "openInterest": 0,
+              "openInterest": 45,
               "impliedVolatility": 0.2500075
             },
             {
               "strike": 361.0,
-              "openInterest": 0,
+              "openInterest": 1,
               "impliedVolatility": 0.2500075
             },
             {
@@ -254,37 +254,37 @@
             },
             {
               "strike": 365.0,
-              "openInterest": 0,
+              "openInterest": 5,
               "impliedVolatility": 0.500005
             },
             {
               "strike": 368.0,
-              "openInterest": 0,
+              "openInterest": 5,
               "impliedVolatility": 0.500005
             },
             {
               "strike": 369.0,
-              "openInterest": 0,
+              "openInterest": 43,
               "impliedVolatility": 0.500005
             },
             {
               "strike": 370.0,
-              "openInterest": 0,
+              "openInterest": 13,
               "impliedVolatility": 0.500005
             },
             {
               "strike": 371.0,
-              "openInterest": 0,
+              "openInterest": 1,
               "impliedVolatility": 0.500005
             },
             {
               "strike": 372.0,
-              "openInterest": 0,
+              "openInterest": 1,
               "impliedVolatility": 0.500005
             },
             {
               "strike": 375.0,
-              "openInterest": 0,
+              "openInterest": 4,
               "impliedVolatility": 0.500005
             },
             {
@@ -294,7 +294,7 @@
             },
             {
               "strike": 377.0,
-              "openInterest": 0,
+              "openInterest": 2,
               "impliedVolatility": 0.500005
             },
             {
