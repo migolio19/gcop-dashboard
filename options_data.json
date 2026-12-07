@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T21:20:28.721749",
+  "last_updated": "2026-12-07T21:25:25.416263",
   "symbols": {
     "GLD": {
       "current_price": 346.3800048828125,
@@ -290,7 +290,7 @@
             {
               "strike": 343.0,
               "openInterest": 686,
-              "impliedVolatility": 0.09961837890625
+              "impliedVolatility": 1.0000000000000003e-05
             },
             {
               "strike": 344.0,
@@ -305,7 +305,7 @@
             {
               "strike": 346.0,
               "openInterest": 775,
-              "impliedVolatility": 1.0000000000000003e-05
+              "impliedVolatility": 0.0180762255859375
             },
             {
               "strike": 347.0,
@@ -927,12 +927,12 @@
             {
               "strike": 346.0,
               "openInterest": 131,
-              "impliedVolatility": 0.04493142578125
+              "impliedVolatility": 0.0434665966796875
             },
             {
               "strike": 347.0,
               "openInterest": 57,
-              "impliedVolatility": 0.07056593505859377
+              "impliedVolatility": 0.088876298828125
             },
             {
               "strike": 348.0,
@@ -947,7 +947,7 @@
             {
               "strike": 350.0,
               "openInterest": 179,
-              "impliedVolatility": 0.20508607421874997
+              "impliedVolatility": 0.215828154296875
             },
             {
               "strike": 351.0,
