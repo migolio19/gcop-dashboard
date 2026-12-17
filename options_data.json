@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-17T14:45:27.450377",
+  "last_updated": "2026-12-17T14:50:23.838858",
   "symbols": {
     "GLD": {
-      "current_price": 336.42999267578125,
+      "current_price": 336.4849853515625,
       "expirations": {
         "2026-12-17": {
           "T": 0.0027397260273972603,
@@ -10,7 +10,7 @@
             {
               "strike": 293.0,
               "openInterest": 7.0,
-              "impliedVolatility": 1.0000000000000003e-05
+              "impliedVolatility": 1.6972671386718752
             },
             {
               "strike": 294.0,
@@ -45,7 +45,7 @@
             {
               "strike": 300.0,
               "openInterest": 69.0,
-              "impliedVolatility": 1.0000000000000003e-05
+              "impliedVolatility": 1.2714880175781247
             },
             {
               "strike": 301.0,
@@ -55,7 +55,7 @@
             {
               "strike": 318.0,
               "openInterest": 0.0,
-              "impliedVolatility": 1.0000000000000003e-05
+              "impliedVolatility": 0.7216824707031251
             },
             {
               "strike": 324.0,
@@ -65,7 +65,7 @@
             {
               "strike": 329.0,
               "openInterest": 0.0,
-              "impliedVolatility": 1.0000000000000003e-05
+              "impliedVolatility": 0.1914143359375
             },
             {
               "strike": 330.0,
@@ -90,52 +90,52 @@
             {
               "strike": 334.0,
               "openInterest": 0.0,
-              "impliedVolatility": 1.0000000000000003e-05
+              "impliedVolatility": 0.16529155029296877
             },
             {
               "strike": 335.0,
               "openInterest": 0.0,
-              "impliedVolatility": 1.0000000000000003e-05
+              "impliedVolatility": 0.08692319335937501
             },
             {
               "strike": 336.0,
               "openInterest": 0.0,
-              "impliedVolatility": 1.0000000000000003e-05
+              "impliedVolatility": 0.09693285888671876
             },
             {
               "strike": 337.0,
               "openInterest": 0.0,
-              "impliedVolatility": 0.11304597900390626
+              "impliedVolatility": 0.10962804443359375
             },
             {
               "strike": 338.0,
               "openInterest": 0.0,
-              "impliedVolatility": 0.0312596875
+              "impliedVolatility": 0.1211025390625
             },
             {
               "strike": 339.0,
               "openInterest": 10.0,
-              "impliedVolatility": 0.33130551513671874
+              "impliedVolatility": 0.12207909179687501
             },
             {
               "strike": 340.0,
               "openInterest": 495.0,
-              "impliedVolatility": 0.062509375
+              "impliedVolatility": 0.132821171875
             },
             {
               "strike": 341.0,
               "openInterest": 215.0,
-              "impliedVolatility": 0.062509375
+              "impliedVolatility": 0.161141201171875
             },
             {
               "strike": 342.0,
               "openInterest": 11.0,
-              "impliedVolatility": 0.062509375
+              "impliedVolatility": 0.18360191406249998
             },
             {
               "strike": 343.0,
               "openInterest": 17.0,
-              "impliedVolatility": 0.062509375
+              "impliedVolatility": 0.195320546875
             },
             {
               "strike": 344.0,
@@ -145,12 +145,12 @@
             {
               "strike": 345.0,
               "openInterest": 10.0,
-              "impliedVolatility": 0.12500875
+              "impliedVolatility": 0.23242955078125
             },
             {
               "strike": 346.0,
               "openInterest": 237.0,
-              "impliedVolatility": 0.12500875
+              "impliedVolatility": 0.25391371093750004
             },
             {
               "strike": 347.0,
@@ -170,7 +170,7 @@
             {
               "strike": 350.0,
               "openInterest": 385.0,
-              "impliedVolatility": 0.12500875
+              "impliedVolatility": 0.39649041015625003
             },
             {
               "strike": 351.0,
@@ -195,7 +195,7 @@
             {
               "strike": 355.0,
               "openInterest": 30.0,
-              "impliedVolatility": 0.2500075
+              "impliedVolatility": 0.46484910156250003
             },
             {
               "strike": 356.0,
@@ -205,12 +205,12 @@
             {
               "strike": 357.0,
               "openInterest": 0.0,
-              "impliedVolatility": 0.2500075
+              "impliedVolatility": 0.5039112109375
             },
             {
               "strike": 358.0,
               "openInterest": 148.0,
-              "impliedVolatility": 0.2500075
+              "impliedVolatility": 0.52539537109375
             },
             {
               "strike": 359.0,
@@ -225,17 +225,17 @@
             {
               "strike": 361.0,
               "openInterest": 6.0,
-              "impliedVolatility": 0.2500075
+              "impliedVolatility": 0.585941640625
             },
             {
               "strike": 362.0,
               "openInterest": 6.0,
-              "impliedVolatility": 0.2500075
+              "impliedVolatility": 0.6054726953125001
             },
             {
               "strike": 363.0,
               "openInterest": 2.0,
-              "impliedVolatility": 0.2500075
+              "impliedVolatility": 0.6250037500000001
             },
             {
               "strike": 364.0,
@@ -245,7 +245,7 @@
             {
               "strike": 365.0,
               "openInterest": 1130.0,
-              "impliedVolatility": 0.2500075
+              "impliedVolatility": 0.5312546875
             },
             {
               "strike": 366.0,
@@ -260,37 +260,37 @@
             {
               "strike": 368.0,
               "openInterest": 0.0,
-              "impliedVolatility": 0.500005
+              "impliedVolatility": 0.7226590234375
             },
             {
               "strike": 370.0,
               "openInterest": 14.0,
-              "impliedVolatility": 0.500005
+              "impliedVolatility": 0.7617211328125001
             },
             {
               "strike": 371.0,
               "openInterest": 2.0,
-              "impliedVolatility": 0.500005
+              "impliedVolatility": 0.7812521875
             },
             {
               "strike": 372.0,
               "openInterest": 5.0,
-              "impliedVolatility": 0.500005
+              "impliedVolatility": 0.79687703125
             },
             {
               "strike": 373.0,
               "openInterest": 0.0,
-              "impliedVolatility": 0.500005
+              "impliedVolatility": 0.8164080859374999
             },
             {
               "strike": 375.0,
               "openInterest": 5.0,
-              "impliedVolatility": 0.500005
+              "impliedVolatility": 0.851563984375
             },
             {
               "strike": 376.0,
               "openInterest": 0.0,
-              "impliedVolatility": 0.500005
+              "impliedVolatility": 0.8710950390625
             },
             {
               "strike": 377.0,
@@ -300,17 +300,17 @@
             {
               "strike": 378.0,
               "openInterest": 0.0,
-              "impliedVolatility": 0.500005
+              "impliedVolatility": 0.9062509375
             },
             {
               "strike": 380.0,
               "openInterest": 17.0,
-              "impliedVolatility": 0.500005
+              "impliedVolatility": 0.945313046875
             },
             {
               "strike": 382.0,
               "openInterest": 4.0,
-              "impliedVolatility": 0.500005
+              "impliedVolatility": 0.9804689453125001
             },
             {
               "strike": 385.0,
@@ -325,7 +325,7 @@
             {
               "strike": 395.0,
               "openInterest": 3.0,
-              "impliedVolatility": 0.500005
+              "impliedVolatility": 1.203128984375
             },
             {
               "strike": 400.0,
@@ -335,12 +335,12 @@
             {
               "strike": 405.0,
               "openInterest": 2.0,
-              "impliedVolatility": 0.500005
+              "impliedVolatility": 1.3671906640625
             },
             {
               "strike": 415.0,
               "openInterest": 0.0,
-              "impliedVolatility": 0.500005
+              "impliedVolatility": 1.6484392578125
             },
             {
               "strike": 420.0,
@@ -360,7 +360,7 @@
             {
               "strike": 445.0,
               "openInterest": 1.0,
-              "impliedVolatility": 0.500005
+              "impliedVolatility": 1.96875015625
             },
             {
               "strike": 450.0,
@@ -370,17 +370,17 @@
             {
               "strike": 460.0,
               "openInterest": 0.0,
-              "impliedVolatility": 0.500005
+              "impliedVolatility": 2.3359416601562493
             },
             {
               "strike": 465.0,
               "openInterest": 0.0,
-              "impliedVolatility": 0.500005
+              "impliedVolatility": 2.4062539843749997
             },
             {
               "strike": 470.0,
               "openInterest": 0.0,
-              "impliedVolatility": 0.500005
+              "impliedVolatility": 2.47656630859375
             },
             {
               "strike": 475.0,
@@ -390,7 +390,7 @@
             {
               "strike": 480.0,
               "openInterest": 0.0,
-              "impliedVolatility": 0.500005
+              "impliedVolatility": 2.6093784765625
             },
             {
               "strike": 485.0,
@@ -410,17 +410,17 @@
             {
               "strike": 500.0,
               "openInterest": 7.0,
-              "impliedVolatility": 0.500005
+              "impliedVolatility": 2.86719033203125
             },
             {
               "strike": 505.0,
               "openInterest": 0.0,
-              "impliedVolatility": 0.500005
+              "impliedVolatility": 2.92969017578125
             },
             {
               "strike": 510.0,
               "openInterest": 3.0,
-              "impliedVolatility": 1.000005
+              "impliedVolatility": 2.99219001953125
             },
             {
               "strike": 515.0,
@@ -440,7 +440,7 @@
             {
               "strike": 530.0,
               "openInterest": 3.0,
-              "impliedVolatility": 0.500005
+              "impliedVolatility": 2.68750328125
             },
             {
               "strike": 535.0,
@@ -462,7 +462,7 @@
             {
               "strike": 260.0,
               "openInterest": 5.0,
-              "impliedVolatility": 0.500005
+              "impliedVolatility": 1.8828130859374999
             },
             {
               "strike": 265.0,
@@ -487,17 +487,17 @@
             {
               "strike": 285.0,
               "openInterest": 1.0,
-              "impliedVolatility": 0.500005
+              "impliedVolatility": 1.0312548437500002
             },
             {
               "strike": 290.0,
               "openInterest": 12.0,
-              "impliedVolatility": 0.500005
+              "impliedVolatility": 0.937500625
             },
             {
               "strike": 294.0,
               "openInterest": 0.0,
-              "impliedVolatility": 0.500005
+              "impliedVolatility": 0.8437515624999999
             },
             {
               "strike": 298.0,
@@ -507,7 +507,7 @@
             {
               "strike": 299.0,
               "openInterest": 0.0,
-              "impliedVolatility": 0.500005
+              "impliedVolatility": 0.9335944140625
             },
             {
               "strike": 300.0,
@@ -527,7 +527,7 @@
             {
               "strike": 303.0,
               "openInterest": 5.0,
-              "impliedVolatility": 0.500005
+              "impliedVolatility": 0.8398453515625
             },
             {
               "strike": 304.0,
@@ -557,12 +557,12 @@
             {
               "strike": 309.0,
               "openInterest": 38.0,
-              "impliedVolatility": 0.2500075
+              "impliedVolatility": 0.6992217578125001
             },
             {
               "strike": 310.0,
               "openInterest": 5.0,
-              "impliedVolatility": 0.2500075
+              "impliedVolatility": 0.5312546875
             },
             {
               "strike": 311.0,
@@ -577,7 +577,7 @@
             {
               "strike": 313.0,
               "openInterest": 0.0,
-              "impliedVolatility": 0.2500075
+              "impliedVolatility": 0.6054726953125001
             },
             {
               "strike": 314.0,
@@ -587,17 +587,17 @@
             {
               "strike": 315.0,
               "openInterest": 8.0,
-              "impliedVolatility": 0.2500075
+              "impliedVolatility": 0.476567734375
             },
             {
               "strike": 316.0,
               "openInterest": 10.0,
-              "impliedVolatility": 0.2500075
+              "impliedVolatility": 0.49219257812500006
             },
             {
               "strike": 318.0,
               "openInterest": 11.0,
-              "impliedVolatility": 0.2500075
+              "impliedVolatility": 0.445318046875
             },
             {
               "strike": 319.0,
@@ -607,37 +607,37 @@
             {
               "strike": 320.0,
               "openInterest": 6.0,
-              "impliedVolatility": 0.2500075
+              "impliedVolatility": 0.4804739453125
             },
             {
               "strike": 321.0,
               "openInterest": 109.0,
-              "impliedVolatility": 0.2500075
+              "impliedVolatility": 0.46484910156250003
             },
             {
               "strike": 322.0,
               "openInterest": 0.0,
-              "impliedVolatility": 0.2500075
+              "impliedVolatility": 0.43945873046875
             },
             {
               "strike": 323.0,
               "openInterest": 0.0,
-              "impliedVolatility": 0.12500875
+              "impliedVolatility": 0.41211525390625
             },
             {
               "strike": 324.0,
               "openInterest": 0.0,
-              "impliedVolatility": 0.12500875
+              "impliedVolatility": 0.3320379296875
             },
             {
               "strike": 325.0,
               "openInterest": 105.0,
-              "impliedVolatility": 0.12500875
+              "impliedVolatility": 0.32227240234374993
             },
             {
               "strike": 326.0,
               "openInterest": 198.0,
-              "impliedVolatility": 0.12500875
+              "impliedVolatility": 0.28516339843749994
             },
             {
               "strike": 327.0,
@@ -647,72 +647,72 @@
             {
               "strike": 328.0,
               "openInterest": 459.0,
-              "impliedVolatility": 0.12500875
+              "impliedVolatility": 0.257819921875
             },
             {
               "strike": 329.0,
               "openInterest": 457.0,
-              "impliedVolatility": 0.12500875
+              "impliedVolatility": 0.23926541992187497
             },
             {
               "strike": 330.0,
               "openInterest": 17.0,
-              "impliedVolatility": 0.12500875
+              "impliedVolatility": 0.21289849609375
             },
             {
               "strike": 331.0,
               "openInterest": 0.0,
-              "impliedVolatility": 0.062509375
+              "impliedVolatility": 0.196297099609375
             },
             {
               "strike": 332.0,
               "openInterest": 0.0,
-              "impliedVolatility": 0.062509375
+              "impliedVolatility": 0.187508125
             },
             {
               "strike": 333.0,
               "openInterest": 1.0,
-              "impliedVolatility": 0.062509375
+              "impliedVolatility": 0.1840901904296875
             },
             {
               "strike": 334.0,
               "openInterest": 71.0,
-              "impliedVolatility": 0.2048419360351562
+              "impliedVolatility": 0.17237155761718753
             },
             {
               "strike": 335.0,
               "openInterest": 547.0,
-              "impliedVolatility": 0.27075924560546877
+              "impliedVolatility": 0.180672255859375
             },
             {
               "strike": 336.0,
               "openInterest": 126.0,
-              "impliedVolatility": 0.2829661547851562
+              "impliedVolatility": 0.1821370849609375
             },
             {
               "strike": 337.0,
               "openInterest": 557.0,
-              "impliedVolatility": 1.0000000000000003e-05
+              "impliedVolatility": 0.22168747070312497
             },
             {
               "strike": 338.0,
               "openInterest": 60.0,
-              "impliedVolatility": 1.0000000000000003e-05
+              "impliedVolatility": 0.2087481469726562
             },
             {
               "strike": 339.0,
               "openInterest": 364.0,
-              "impliedVolatility": 1.0000000000000003e-05
+              "impliedVolatility": 0.2417068017578125
             },
             {
               "strike": 340.0,
               "openInterest": 392.0,
-              "impliedVolatility": 1.0000000000000003e-05
+              "impliedVolatility": 0.31323928955078123
             },
             {
               "strike": 341.0,
               "openInterest": 0.0,
-              "impliedVolatility": 1.0000000000000003e-05
+              "impliedVolatility": 0.4184628466796875
             },
             {
               "strike": 342.0,
@@ -722,7 +722,7 @@
             {
               "strike": 343.0,
               "openInterest": 0.0,
-              "impliedVolatility": 1.0000000000000003e-05
+              "impliedVolatility": 0.53320779296875
             },
             {
               "strike": 344.0,
@@ -732,7 +732,7 @@
             {
               "strike": 345.0,
               "openInterest": 14.0,
-              "impliedVolatility": 1.0000000000000003e-05
+              "impliedVolatility": 0.6357458300781251
             },
             {
               "strike": 346.0,
@@ -747,22 +747,22 @@
             {
               "strike": 348.0,
               "openInterest": 3.0,
-              "impliedVolatility": 1.0000000000000003e-05
+              "impliedVolatility": 0.5273484765625001
             },
             {
               "strike": 349.0,
               "openInterest": 2.0,
-              "impliedVolatility": 1.0000000000000003e-05
+              "impliedVolatility": 0.6723665576171877
             },
             {
               "strike": 350.0,
               "openInterest": 4.0,
-              "impliedVolatility": 1.0000000000000003e-05
+              "impliedVolatility": 0.7192410888671875
             },
             {
               "strike": 365.0,
               "openInterest": 1.0,
-              "impliedVolatility": 1.0000000000000003e-05
+              "impliedVolatility": 0.993164130859375
             }
           ]
         }
